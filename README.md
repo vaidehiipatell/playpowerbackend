@@ -55,3 +55,4 @@ Using Mongoose models: `User`, `Quiz`, `Submission`. An index enforces unique (`
 - Groq JSON outputs may occasionally be non-strict JSON; code falls back to mock behavior.
 - No rate limiting. Consider adding for production.
 - Email notifications and Redis caching not yet implemented.
+# playpowerbackend
